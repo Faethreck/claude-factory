@@ -1,0 +1,15 @@
+{
+  "name": "claude-factory",
+  "description": "A review pipeline for Claude Code: spec, builder, four independent reviewers and an approver",
+  "owner": {
+    "name": "Prinvo",
+    "email": "hello@prinvo.net"
+  },
+  "plugins": [
+    {
+      "name": "factory",
+      "source": "./plugins/factory",
+      "description": "Take a feature from spec to a reviewed pull request. Four independent reviewers, an approver, and a human always merges."
+    }
+  ]
+}

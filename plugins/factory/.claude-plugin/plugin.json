@@ -1,0 +1,15 @@
+{
+  "name": "factory",
+  "displayName": "Factory",
+  "version": "1.0.0",
+  "description": "Take a feature from spec to a reviewed pull request: a spec writer, a builder in an isolated worktree, four independent reviewers (security, ux, ui, code) and an approver. It never merges.",
+  "author": {
+    "name": "Prinvo",
+    "email": "hello@prinvo.net",
+    "url": "https://prinvo.net"
+  },
+  "homepage": "https://github.com/Faethreck/claude-factory",
+  "repository": "https://github.com/Faethreck/claude-factory",
+  "license": "MIT",
+  "keywords": ["code-review", "pull-request", "agents", "security", "workflow"]
+}
