@@ -54,7 +54,7 @@ Everything is plain Markdown in `plugins/factory/skills/factory/`. `SKILL.md` ho
 
 ## Credits
 
-Made by [Prinvo](https://prinvo.net), an ERP for Chilean businesses built with this pipeline every day. The demo video uses the [Hairline](https://www.npmjs.com/package/@lucasmarkes/hairline) style by Lucas Marques (MIT).
+Made by [Prinvo](https://prinvo.net), a software company that ships with this pipeline every day. The demo video uses the [Hairline](https://www.npmjs.com/package/@lucasmarkes/hairline) style by Lucas Marques (MIT).
 
 Need it adapted to your repo and team? Write to hello@prinvo.net.
 
